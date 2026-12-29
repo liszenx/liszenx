@@ -1,10 +1,27 @@
-![An 8-bit spaceship drifting through a starfield past a ringed planet](assets/pixel-space.gif)
+<p align="center">
+  <img src="assets/pixel-space.gif" width="720" alt="An 8-bit spaceship drifting through a starfield past a ringed planet">
+</p>
 
-# Hi, I’m liszenx
+<h1 align="center">Hi, I’m liszenx</h1>
+
+<p align="center"><strong>Web Development · Machine Learning</strong></p>
+
+---
+
+## About Me
 
 I like building for the web and learning by making things.
 
-## Tech stack
+**Interests**
+
+- Machine learning
+- Space and astronomy
+- Rockets and space technology
+- Open source
+
+---
+
+## Skills
 
 <p>
   <img src="assets/tech/html.png" width="48" height="48" alt="HTML" title="HTML">
@@ -19,6 +36,8 @@ I like building for the web and learning by making things.
   <img src="assets/tech/latex.png" width="48" height="48" alt="LaTeX" title="LaTeX">
 </p>
 
-## Interests
+---
 
-Machine learning · Space and astronomy · Rockets and space technology · Open source
+<p align="center">
+  <img src="assets/pixel-horizon.png" width="720" alt="A pixel-art horizon under a starry sky">
+</p>
