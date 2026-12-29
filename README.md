@@ -6,9 +6,18 @@ I like building for the web and learning by making things.
 
 ## Tech stack
 
-- **Web** · HTML, CSS, JavaScript, TypeScript, React
-- **Machine learning** · Python, PyTorch, NumPy, TorchVision
-- **Writing** · LaTeX
+<p>
+  <img src="assets/tech/html.png" width="48" height="48" alt="HTML" title="HTML">
+  <img src="assets/tech/css.png" width="48" height="48" alt="CSS" title="CSS">
+  <img src="assets/tech/javascript.png" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="assets/tech/typescript.png" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="assets/tech/react.png" width="48" height="48" alt="React" title="React">
+  <img src="assets/tech/python.png" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/tech/pytorch.png" width="48" height="48" alt="PyTorch" title="PyTorch">
+  <img src="assets/tech/numpy.png" width="48" height="48" alt="NumPy" title="NumPy">
+  <img src="assets/tech/torchvision.png" width="48" height="48" alt="TorchVision" title="TorchVision">
+  <img src="assets/tech/latex.png" width="48" height="48" alt="LaTeX" title="LaTeX">
+</p>
 
 ## Interests
 
