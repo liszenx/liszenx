@@ -41,6 +41,7 @@ I build full-stack web apps and machine learning projects, and design mechanical
 <p>
   <img src="assets/ui/s-ml.svg" height="56" alt="ML and science">
   <img src="assets/tech/python.png" width="56" height="56" alt="Python" title="Python">
+  <img src="assets/tech/cplusplus.png" width="56" height="56" alt="C++" title="C++">
   <img src="assets/tech/pytorch.png" width="56" height="56" alt="PyTorch" title="PyTorch">
   <img src="assets/tech/numpy.png" width="56" height="56" alt="NumPy" title="NumPy">
   <img src="assets/tech/torchvision.png" width="56" height="56" alt="TorchVision" title="TorchVision">
@@ -48,9 +49,10 @@ I build full-stack web apps and machine learning projects, and design mechanical
 </p>
 
 <p>
-  <img src="assets/ui/s-design.svg" height="56" alt="3D and video">
+  <img src="assets/ui/s-design.svg" height="56" alt="3D and media">
   <img src="assets/tech/solidworks.png" width="56" height="56" alt="SolidWorks" title="SolidWorks">
   <img src="assets/tech/blender.png" width="56" height="56" alt="Blender" title="Blender">
+  <img src="assets/tech/photoshop.png" width="56" height="56" alt="Photoshop" title="Photoshop">
   <img src="assets/tech/aftereffects.png" width="56" height="56" alt="After Effects" title="After Effects">
   <img src="assets/tech/premierepro.png" width="56" height="56" alt="Premiere Pro" title="Premiere Pro">
 </p>
