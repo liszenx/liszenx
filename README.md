@@ -10,14 +10,14 @@
 
 ## About Me
 
-I like building for the web and learning by making things.
+I build websites and machine learning projects, and design mechanical systems for rockets.
 
 **Interests**
 
 - Machine learning
-- Space and astronomy
-- Rockets and space technology
-- Open source
+- Rocketry and recovery systems
+- Mechanical design and simulation
+- Astronomy and planetary science
 
 ---
 
