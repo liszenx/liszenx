@@ -42,6 +42,7 @@ I build full-stack web apps and machine learning projects, and design mechanical
   <img src="assets/ui/s-ml.svg" height="56" alt="ML and science">
   <img src="assets/tech/python.png" width="56" height="56" alt="Python" title="Python">
   <img src="assets/tech/cplusplus.png" width="56" height="56" alt="C++" title="C++">
+  <img src="assets/tech/csharp.png" width="56" height="56" alt="C#" title="C#">
   <img src="assets/tech/pytorch.png" width="56" height="56" alt="PyTorch" title="PyTorch">
   <img src="assets/tech/numpy.png" width="56" height="56" alt="NumPy" title="NumPy">
   <img src="assets/tech/torchvision.png" width="56" height="56" alt="TorchVision" title="TorchVision">
