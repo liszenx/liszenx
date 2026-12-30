@@ -29,10 +29,12 @@ I build full-stack web apps and machine learning projects, and design mechanical
   <img src="assets/tech/javascript.png" width="56" height="56" alt="JavaScript" title="JavaScript">
   <img src="assets/tech/typescript.png" width="56" height="56" alt="TypeScript" title="TypeScript">
   <img src="assets/tech/react.png" width="56" height="56" alt="React" title="React">
+  <img src="assets/tech/vscode.png" width="56" height="56" alt="VS Code" title="VS Code">
 </p>
 
 <p>
   <img src="assets/ui/s-backend.svg" height="56" alt="Backend">
+  <img src="assets/tech/nodejs.png" width="56" height="56" alt="Node.js" title="Node.js">
   <img src="assets/tech/supabase.png" width="56" height="56" alt="Supabase" title="Supabase">
   <img src="assets/tech/postgresql.png" width="56" height="56" alt="PostgreSQL" title="PostgreSQL">
   <img src="assets/tech/cloudflare.png" width="56" height="56" alt="Cloudflare" title="Cloudflare">
